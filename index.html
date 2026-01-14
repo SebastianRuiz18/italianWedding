@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Theodore & Isabella | 12.09.2026</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button id="music-toggle" class="music-floating-btn">
+        <i class="fas fa-play"></i>
+    </button>
+    <audio id="bg-music" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="enter-site-floating" class="enter-floating-btn hidden-btn">
+        <span class="btn-small-caps">ENTER</span>
+        <span class="btn-script">Details</span>
+    </button>
+
+    <div id="opening-overlay" class="opening-overlay">
+        
+        <div id="global-bg-spam" class="collage-bg-details hidden-bg">
+            <img src="img/intro-detail.webp" alt="" class="bg-detail-img pos-1">
+            <img src="img/intro-detail2.webp" alt="" class="bg-detail-img pos-2">
+            <img src="img/intro-detail3.webp" alt="" class="bg-detail-img pos-3">
+            <img src="img/intro-detail4.webp" alt="" class="bg-detail-img pos-4">
+            <img src="img/intro-detail2.webp" alt="" class="bg-detail-img pos-5">
+            <img src="img/intro-detail.webp" alt="" class="bg-detail-img pos-6">
+            <img src="img/intro-detail4.webp" alt="" class="bg-detail-img pos-7">
+            <img src="img/intro-detail3.webp" alt="" class="bg-detail-img pos-8">
+            <img src="img/intro-detail.webp" alt="" class="bg-detail-img pos-9">
+            <img src="img/intro-detail2.webp" alt="" class="bg-detail-img pos-10">
+            <img src="img/intro-detail4.webp" alt="" class="bg-detail-img pos-11">
+            <img src="img/intro-detail3.webp" alt="" class="bg-detail-img pos-12">
+        </div>
+
+        <div class="vertical-layout">
+            
+            <div id="envelope-stage" class="stage-container">
+                <div class="pre-open-text">
+                    <h1 class="main-names-intro">THEODORE <span class="ampersand">&</span> ISABELLA</h1>
+                    <p class="intro-date">09 . 12 . 2026</p>
+                </div>
+
+                <div class="envelope-wrapper" id="trigger-open">
+                    <img src="img/envelope-closed.webp" class="envelope-img" alt="Envelope">
+                    <div class="wax-seal-btn fade-in-loop">OPEN</div>
+                </div>
+            </div>
+
+            <div id="collage-content" class="collage-content hidden-content">
+
+                <div class="collage-row row-envelope">
+                    <img src="img/envelope-open.webp" alt="Open Envelope" class="img-envelope">
+                </div>
+
+                <div class="collage-row row-card slide-in">
+                    <img src="img/invitation-card.webp" alt="Invitation" class="img-card shadow-hard">
+                </div>
+
+                <div class="collage-row row-tickets slide-in delay-1">
+                    <div class="ticket-item ticket-1">
+                        <img src="img/dresscode_ticket.png" alt="Dress Code" class="ticket-img shadow-hard">
+                    </div>
+                    <div class="ticket-item ticket-2">
+                        <img src="img/elcielo_ticket.png" alt="Venue" class="ticket-img shadow-hard">
+                    </div>
+                    <div class="ticket-item ticket-3">
+                        <img src="img/rsvp-card.png" alt="RSVP Ticket" class="ticket-img shadow-hard">
+                    </div>
+                </div>
+
+                <div class="collage-row row-polaroids slide-in delay-2">
+                    <div class="polaroid-frame">
+                        <img src="https://images.pixieset.com/345237701/d708952a256340de3f37475e2cede8fc-large.jpeg" alt="Photo 1">
+                    </div>
+                    <div class="polaroid-frame">
+                        <img src="https://images.pixieset.com/345237701/578d088d241a7e510e74e1050afbd40e-large.jpeg" alt="Photo 2">
+                    </div>
+                    <div class="polaroid-frame">
+                        <img src="https://images.pixieset.com/345237701/b93a2fc56074ddcb184f906ffb1776d7-large.jpeg" alt="Photo 3">
+                    </div>
+                </div>
+
+                <div class="collage-row row-wax-seal slide-in delay-3" style="margin-top: 40px; margin-bottom: 120px;">
+                    <img src="img/wax-seal.webp" alt="Seal" class="img-wax-seal">
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div id="main-website" class="main-website hidden-site">
+        
+        <header class="hero-section">
+            <div class="video-container">
+                <video autoplay muted loop playsinline class="hero-video" poster="img/intro-couple.png">
+                    <source src="img/hero-video.mp4" type="video/mp4">
+                </video>
+                <div class="overlay"></div>
+            </div>
+            <div class="hero-content fade-in-up">
+                <p class="hero-subtitle">The Wedding of</p>
+                <h1 class="main-title">THEODORE <span class="ampersand-hero">&</span> ISABELLA</h1>
+                <div class="hero-divider"></div>
+                <p class="hero-date uppercase">September 12th, 2026</p>
+            </div>
+            <div class="scroll-indicator"><i class="fas fa-chevron-down fade-in-loop"></i></div>
+        </header>
+
+        <section class="section bg-white framed-couple-section">
+            <div class="container">
+                <div class="framed-layout">
+                    <div class="framed-photo-wrapper fade-in-up">
+                        <div class="double-border-box">
+                            <img src="https://images.pixieset.com/345237701/20842f8f32f996a7e3248597ce3ce983-large.jpeg" alt="Couple" class="framed-img">
+                        </div>
+                    </div>
+                    <div class="framed-text-content fade-in-up">
+                        <h2 class="script-date-full">September 12th</h2>
+                        <h3 class="serif-location">NAPA VALLEY</h3>
+                        <p class="small-year">CALIFORNIA</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="story" class="section story-section">
+            <div class="container">
+                <h2 class="section-title text-center script-heading big-title">Our Story</h2>
+                
+                <div class="story-timeline">
+                    <div class="story-row">
+                        <div class="story-image-container fade-in-up">
+                            <img src="https://images.pixieset.com/345237701/c9d6f13a2dc5f802fbcea62acbd60ec9-large.jpeg" alt="The Beginning" class="story-img">
+                        </div>
+                        <div class="story-text-container fade-in-up delay-1">
+                            <h3 class="story-subtitle">New York, 2021</h3>
+                            <p class="story-paragraph">
+                                We met at a gallery opening in SoHo on a rainy Tuesday. What started as a conversation about art quickly turned into dinner, and by dessert, we knew this was different.
+                            </p>
+                            <p class="story-paragraph">
+                                A few months later, Isabella moved to Los Angeles for work. For a year, we collected flight miles and late-night calls, proving that distance only made the heart grow fonder.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="story-row reverse-layout">
+                        <div class="story-image-container fade-in-up delay-2">
+                             <img src="https://images.pixieset.com/345237701/353ae2a426258435f696f119de0e4dfe-large.jpeg" alt="The Proposal" class="story-img">
+                        </div>
+                        <div class="story-text-container fade-in-up delay-3">
+                            <h3 class="story-subtitle">The Proposal</h3>
+                            <p class="story-paragraph">
+                                In 2024, Theodore moved to the West Coast so we could start our life together. On an autumn evening in Lake Como, under the wisteria at Villa d'Este, he asked the question.
+                            </p>
+                            <p class="story-paragraph">
+                                We celebrated privately with wine and pasta, promising to spend the rest of our lives making memories just like that one.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="story-footer text-center fade-in-up delay-4">
+                    <p class="closing-line">And so the forever begins.</p>
+                    <p class="signature-dark">Theodore & Isabella</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="itinerary" class="section bg-beige itinerary-section">
+            <div class="container">
+                <h2 class="section-title text-center" style="margin-bottom: 50px;">ITINERARY</h2>
+                <div class="itinerary-grid">
+                    <div class="itinerary-item">
+                        <img src="img/ceremonia-icon.png" alt="Ceremony" class="itinerary-icon">
+                        <h3 class="itinerary-name">Ceremony</h3>
+                        <p class="itinerary-time">3:30 PM</p>
+                    </div>
+                    <div class="itinerary-item">
+                        <img src="img/coctel-icon.png" alt="Cocktail" class="itinerary-icon">
+                        <h3 class="itinerary-name">Cocktail Hour</h3>
+                        <p class="itinerary-time">4:30 PM</p>
+                    </div>
+                    <div class="itinerary-item">
+                        <img src="img/cena-icon.png" alt="Dinner" class="itinerary-icon">
+                        <h3 class="itinerary-name">Dinner</h3>
+                        <p class="itinerary-time">6:00 PM</p>
+                    </div>
+                    <div class="itinerary-item">
+                        <img src="img/pastel-icon.png" alt="Cake" class="itinerary-icon">
+                        <h3 class="itinerary-name">Cake Cutting</h3>
+                        <p class="itinerary-time">8:00 PM</p>
+                    </div>
+                    <div class="itinerary-item">
+                        <img src="img/baile-icon.png" alt="Party" class="itinerary-icon">
+                        <h3 class="itinerary-name">Party</h3>
+                        <p class="itinerary-time">9:00 PM</p>
+                    </div>
+                    <div class="itinerary-item">
+                        <img src="img/despedida-icon.png" alt="After Party" class="itinerary-icon">
+                        <h3 class="itinerary-name">After Party</h3>
+                        <p class="itinerary-time">11:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="info" class="section info-section">
+            <div class="container">
+                <h2 class="section-title">GUEST INFORMATION</h2>
+                
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="card-header">
+                            <img src="img/hotel-icon.png" alt="Accommodation" class="card-icon-hotel">
+                            <h3>Accommodation</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Napa Valley offers a variety of beautiful stays. We recommend booking in advance as September is peak season.</p>
+                            <div class="highlight-text">
+                                <a href="#" class="contact-link">Auberge du Soleil<br></a>
+                                <a href="#" class="contact-link">Solage, Auberge Resorts<br></a>
+                                <a href="#" class="contact-link">Montage Healdsburg<br></a>
+                                <a href="#" class="contact-link">Carneros Resort<br></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="card-header">
+                            <img src="img/reception-icon.png" alt="Venue" class="card-icon">
+                            <h3>The Venue</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>The ceremony and reception will take place at:</p>
+                            <p><a href="#" class="contact-link">Chateau St. Jean</a><br>
+                            <p>Please arrive by 3:00 PM for a welcome drink before the ceremony begins at 3:30 PM.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="card-header">
+                            <img src="img/transport-icon.png" alt="Transport" class="card-icon">
+                            <h3>Transport</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Uber and Lyft are limited in the valley late at night. We recommend pre-booking private transport.</p>
+                            <div class="highlight-text">
+                                Napa Valley Tours<br>
+                                <a href="tel:+17075550199" class="contact-link">+1 (707) 555 0199</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="striped-section">
+                    <h3 class="striped-section-title">Additional Details</h3>
+                    <div class="details-flex-container">
+                        <div class="detail-box">
+                            <h3>Dress Code</h3>
+                            <p>We invite you to dress formally for the occasion.</p>
+                            
+                            <p class="cursive-detail">Black Tie Optional</p>
+                            
+                            <p style="font-size: 0.9rem; margin-top: 10px; font-weight: 500;">
+                                Gentlemen in tuxedos or dark suits. Ladies in floor-length gowns.
+                            </p>
+                        </div>
+                        
+                        <div class="detail-box center-box">
+                            <img src="img/table-setting-icon.png" alt="Detail" class="center-icon">
+                        </div>
+                        
+                        <div class="detail-box">
+                            <h3>Children</h3>
+                            <p>We love your little ones, but our wedding will be an:</p>
+                            <p class="cursive-detail">Adults Only Affair</p>
+                            <p>Thank you for understanding.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="registry" class="section registry-section">
+            <div class="container">
+                <div class="registry-editorial-grid">
+                    <div class="registry-col-text">
+                        <div class="registry-header-group">
+                            <h2 class="registry-title-main">
+                                GIFT<br>REGISTRY
+                            </h2>
+                            <img src="img/gift-icon.png" alt="Gift" class="icon-gift-large">
+                        </div>
+
+                        <p class="registry-msg-text">
+                            Your presence is the greatest gift of all.<br><br>
+                            However, should you wish to honour us with a gift, 
+                            a contribution to our honeymoon fund or our registry would be warmly appreciated.
+                        </p>
+                    </div>
+
+                    <div class="registry-col-card">
+                        <div class="zelle-card-frame">
+                            <div class="payment-option">
+                                <h3 class="zelle-heading">Zelle</h3>
+                                <p class="zelle-info">+1 (555) 012 3456</p>
+
+                                <div class="qr-display-box">
+                                    <img src="img/zelle-qr.png" alt="QR Zelle" class="qr-code-img">
+                                </div>
+                            </div>
+                            
+                            <div class="card-internal-divider"></div>
+                            
+                            <div class="payment-option">
+                                <h3 class="zelle-heading" style="font-size: 2.5rem;">Amazon</h3>
+                                <p class="bank-name" style="margin-bottom: 20px;">Wedding Registry</p>
+                                <a href="https://www.amazon.com/wedding" target="_blank" class="editorial-btn dark" style="padding: 12px 30px; display: inline-block; text-decoration: none;">VIEW REGISTRY</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="rsvp" class="section bg-beige">
+            <div class="container narrow-container text-center">
+                
+                <div id="rsvp-login-view" class="rsvp-editorial-card fade-in-up">
+                    <div class="rsvp-card-inner">
+                        <h2 class="rsvp-script-title">Rsvp</h2>
+                        <p class="rsvp-instruction-text">
+                            We have reserved a special seat for you.<br>
+                            Please enter your personal code:
+                        </p>
+                        <div class="input-wrapper-centered">
+                            <input type="text" id="rsvp-code-input" placeholder="CODE" class="rsvp-code-style">
+                        </div>
+                        <button id="rsvp-check-btn" class="editorial-btn dark">ENTER</button>
+                        <p id="rsvp-error-msg" style="display:none; color:#a85e5e; margin-top:15px; font-size: 0.8rem;">Invalid code, please try again.</p>
+                    </div>
+                </div>
+
+                <div id="rsvp-form-view" class="rsvp-editorial-card rsvp-hidden">
+                    <div class="rsvp-card-inner">
+                        <h2 class="rsvp-script-title-small">Confirmation</h2>
+                        <p class="rsvp-deadline-text">Please confirm before August 1st</p>
+                        
+                        <form id="rsvp-form">
+                            <div id="dynamic-guests-container" class="dynamic-content-area"></div>
+                            
+                            <div class="common-fields">
+                                <h3 class="common-field-title">Message for the Couple</h3>
+                                <textarea name="message" class="rsvp-input-style" rows="2" placeholder="Write your best wishes..."></textarea>
+                                
+                                <h3 class="common-field-title">Song Request</h3>
+                                <input type="text" name="song" class="rsvp-input-style" placeholder="Song Name / Artist">
+                            </div>
+                            
+                            <button type="submit" class="editorial-btn dark full-width" style="margin-top: 30px;">SEND CONFIRMATION</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div id="rsvp-success-msg" class="rsvp-editorial-card rsvp-hidden">
+                    <div class="rsvp-card-inner flex-center">
+                        <h3 class="success-script">Thank You</h3>
+                        <p class="success-text">Your confirmation has been received.</p>
+                        <div class="success-divider"></div>
+                        <p class="success-subtext">See you in September.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <div class="container text-center">
+                <h2 class="section-title">CONTACT</h2>
+                <p class="contact-intro">
+                    If you have any questions regarding logistics or accommodation, please feel free to reach out.
+                </p>
+                <div class="contact-box-framed">
+                    <div class="contact-wrapper">
+                        <div class="contact-item">
+                            <h3 class="contact-type">Email</h3>
+                            <a href="mailto:rsvp@theodoreandisabella.com" class="contact-link">rsvp@theodoreandisabella.com</a>
+                        </div>
+                        <div class="contact-vertical-line"></div>
+                        <div class="contact-item">
+                            <h3 class="contact-type">Phone</h3>
+                            <a href="#" class="contact-link">+1 (707) 555 0123</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="footer-content">
+                <h2 class="footer-names">THEODORE <span class="footer-amp">&</span> ISABELLA</h2>
+                <p class="footer-date">09 . 12 . 2026</p>
+                <div class="footer-divider"></div>
+                <a href="#" target="_blank" class="footer-credit">
+                    MADE BY SLIVER
+                </a>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
