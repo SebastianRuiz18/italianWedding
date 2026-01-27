@@ -8,7 +8,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const mainSite = document.getElementById('main-website');
     const musicBtn = document.getElementById('music-toggle');
     const bgMusic = document.getElementById('bg-music');
+    
+    // Botón flotante "Enter"
     const enterFloatingBtn = document.getElementById('enter-site-floating');
+
+    // TICKET RSVP (El que acabamos de crear en HTML)
+    const rsvpTicketTrigger = document.getElementById('rsvp-ticket-trigger');
 
     let isMusicPlaying = false;
     let isOpened = false;
@@ -32,8 +37,10 @@ document.addEventListener('DOMContentLoaded', () => {
         if(isOpened) return;
         isOpened = true;
         
+        // Iniciar música si no está sonando
         if(!isMusicPlaying) musicBtn.click(); 
 
+        // Ocultar sobre cerrado
         stageEnvelope.style.opacity = '0';
         stageEnvelope.style.transform = 'translateY(-20px)';
 
@@ -42,21 +49,25 @@ document.addEventListener('DOMContentLoaded', () => {
             collageContent.classList.remove('hidden-content');
             collageContent.classList.add('visible-content');
             
+            // MOSTRAR BOTÓN FLOTANTE
             if(enterFloatingBtn) {
                 enterFloatingBtn.classList.remove('hidden-btn');
                 enterFloatingBtn.classList.add('fade-in-btn');
             }
 
+            // Scroll suave
             setTimeout(() => {
                 window.scrollBy({ top: 100, behavior: 'smooth' });
             }, 800);
         }, 500); 
     });
 
-    // --- TRANSICIÓN AL SITIO PRINCIPAL ---
+    // --- FUNCIÓN: TRANSICIÓN AL SITIO PRINCIPAL ---
     const goToSite = () => {
+        // 1. Desvanecer Overlay
         overlay.style.opacity = '0';
         
+        // 2. Manejar el botón flotante (desaparecerlo)
         if(enterFloatingBtn) {
             enterFloatingBtn.classList.remove('fade-in-btn');
             enterFloatingBtn.style.transition = "opacity 0.5s ease"; 
@@ -64,6 +75,7 @@ document.addEventListener('DOMContentLoaded', () => {
             enterFloatingBtn.style.pointerEvents = 'none'; 
         }
 
+        // 3. Esperar la animación y mostrar el sitio
         setTimeout(() => {
             overlay.style.display = 'none';
             if(enterFloatingBtn) enterFloatingBtn.style.display = 'none'; 
@@ -72,15 +84,32 @@ document.addEventListener('DOMContentLoaded', () => {
         }, 1000);
     };
 
+    // Click en el botón flotante normal
     if(enterFloatingBtn) {
         enterFloatingBtn.addEventListener('click', goToSite);
+    }
+
+    // --- NUEVO: CLICK EN EL TICKET RSVP ---
+    // Esto hace la transición y luego baja hasta la sección RSVP
+    if(rsvpTicketTrigger) {
+        rsvpTicketTrigger.addEventListener('click', () => {
+            // 1. Ejecutar la transición al sitio
+            goToSite();
+
+            // 2. Esperar a que el sitio aparezca (1100ms) y hacer scroll
+            setTimeout(() => {
+                const rsvpSection = document.getElementById('rsvp');
+                if(rsvpSection) {
+                    rsvpSection.scrollIntoView({ behavior: 'smooth' });
+                }
+            }, 1100);
+        });
     }
     
     // ============================================================
     // 2. LÓGICA RSVP (MODO DEMO SIN CORREO)
     // ============================================================
     
-    // Códigos en inglés/español mix para testing
     const guestCodes = {
         'GUEST1': 1,
         'COUPLE2': 2,
@@ -133,8 +162,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     
                     <label class="input-label">Dietary Restrictions</label>
                     <input type="text" name="guest_${i}_diet" class="rsvp-input-style" placeholder="e.g. Vegan, Nut Allergy">
-                    
-                    </div>
+                </div>
             `;
             dynamicContainer.insertAdjacentHTML('beforeend', guestHTML);
         }

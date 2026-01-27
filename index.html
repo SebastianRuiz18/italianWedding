@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Theodore & Isabella | 12.09.2026</title>
+    <title>Leonardo & Sofia | 12.09.2026</title>
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,7 +17,7 @@
         <i class="fas fa-play"></i>
     </button>
     <audio id="bg-music" loop>
-        <source src="music.mp3" type="audio/mpeg">
+        <source src="music.ogg" type="audio/ogg">
     </audio>
 
     <button id="enter-site-floating" class="enter-floating-btn hidden-btn">
@@ -27,26 +27,11 @@
 
     <div id="opening-overlay" class="opening-overlay">
         
-        <div id="global-bg-spam" class="collage-bg-details hidden-bg">
-            <img src="img/intro-detail.webp" alt="" class="bg-detail-img pos-1">
-            <img src="img/intro-detail2.webp" alt="" class="bg-detail-img pos-2">
-            <img src="img/intro-detail3.webp" alt="" class="bg-detail-img pos-3">
-            <img src="img/intro-detail4.webp" alt="" class="bg-detail-img pos-4">
-            <img src="img/intro-detail2.webp" alt="" class="bg-detail-img pos-5">
-            <img src="img/intro-detail.webp" alt="" class="bg-detail-img pos-6">
-            <img src="img/intro-detail4.webp" alt="" class="bg-detail-img pos-7">
-            <img src="img/intro-detail3.webp" alt="" class="bg-detail-img pos-8">
-            <img src="img/intro-detail.webp" alt="" class="bg-detail-img pos-9">
-            <img src="img/intro-detail2.webp" alt="" class="bg-detail-img pos-10">
-            <img src="img/intro-detail4.webp" alt="" class="bg-detail-img pos-11">
-            <img src="img/intro-detail3.webp" alt="" class="bg-detail-img pos-12">
-        </div>
-
         <div class="vertical-layout">
             
             <div id="envelope-stage" class="stage-container">
                 <div class="pre-open-text">
-                    <h1 class="main-names-intro">THEODORE <span class="ampersand">&</span> ISABELLA</h1>
+                    <h1 class="main-names-intro">LEONARDO <span class="ampersand">&</span> SOFIA</h1>
                     <p class="intro-date">09 . 12 . 2026</p>
                 </div>
 
@@ -63,30 +48,80 @@
                 </div>
 
                 <div class="collage-row row-card slide-in">
-                    <img src="img/invitation-card.webp" alt="Invitation" class="img-card shadow-hard">
+                    <div class="css-invitation-card shadow-hard">
+                        <div class="inv-header">WITH THE BLESSING OF GOD<br>AND OUR FAMILIES</div>
+                        
+                        <div class="inv-names">
+                            <span class="name-serif">Leonardo</span>
+                            <span class="name-amp">&</span>
+                            <span class="name-serif">Sofia</span>
+                        </div>
+
+                        <div class="inv-body">
+                            WE INVITE YOU TO SHARE IN THE<br>JOY OF OUR MARRIAGE
+                        </div>
+
+                        <div class="inv-date">
+                            SEPTEMBER 12, 2026
+                        </div>
+
+                        <div class="inv-divider"></div>
+
+                        <div class="inv-details">
+                            <div class="inv-loc-group">
+                                <span class="inv-script-title">Ceremony</span>
+                                <span class="inv-place">CHATEAU ST. JEAN</span>
+                                <span class="inv-time">3:30 PM</span>
+                            </div>
+                            <div class="inv-loc-group">
+                                <span class="inv-script-title">Reception</span>
+                                <span class="inv-place">CHATEAU ST. JEAN WINERY</span>
+                                <span class="inv-time">4:30 PM</span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
                 <div class="collage-row row-tickets slide-in delay-1">
+                    
                     <div class="ticket-item ticket-1">
-                        <img src="img/dresscode_ticket.png" alt="Dress Code" class="ticket-img shadow-hard">
+                        <div class="css-ticket shadow-hard">
+                            <div class="ticket-border">
+                                <h3 class="ticket-title">DRESS CODE</h3>
+                                <p class="ticket-script">Black Tie</p>
+                            </div>
+                        </div>
                     </div>
+
                     <div class="ticket-item ticket-2">
-                        <img src="img/elcielo_ticket.png" alt="Venue" class="ticket-img shadow-hard">
+                        <div class="css-ticket shadow-hard">
+                            <div class="ticket-border">
+                                <h3 class="ticket-title">EL CIELO</h3>
+                                <p class="ticket-script">Chateau St. Jean</p>
+                            </div>
+                        </div>
                     </div>
+
                     <div class="ticket-item ticket-3">
-                        <img src="img/rsvp-card.png" alt="RSVP Ticket" class="ticket-img shadow-hard">
+                        <div class="css-ticket shadow-hard rsvp-ticket-style" id="rsvp-ticket-trigger">
+                            <div class="ticket-border dotted-border">
+                                <h3 class="ticket-title">ADMIT ONE</h3>
+                                <p class="ticket-script" style="font-size: 1.8rem; margin-top: 5px;">Rsvp Here</p>
+                                <p class="ticket-sub">CLICK TO CONFIRM</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
                 <div class="collage-row row-polaroids slide-in delay-2">
                     <div class="polaroid-frame">
-                        <img src="https://images.pixieset.com/345237701/d708952a256340de3f37475e2cede8fc-large.jpeg" alt="Photo 1">
+                        <img src="https://i.pinimg.com/736x/bc/d8/e2/bcd8e2f3388f6cd0a69387f5e9031b4d.jpg" alt="Photo 1">
                     </div>
                     <div class="polaroid-frame">
-                        <img src="https://images.pixieset.com/345237701/578d088d241a7e510e74e1050afbd40e-large.jpeg" alt="Photo 2">
+                        <img src="https://i.pinimg.com/736x/84/6e/17/846e1761dc8c9631dfea80da8cb1e133.jpg" alt="Photo 2">
                     </div>
                     <div class="polaroid-frame">
-                        <img src="https://images.pixieset.com/345237701/b93a2fc56074ddcb184f906ffb1776d7-large.jpeg" alt="Photo 3">
+                        <img src="https://i.pinimg.com/1200x/b7/b5/12/b7b512318892695179985ed1ee43c8bc.jpg" alt="Photo 3">
                     </div>
                 </div>
 
@@ -103,13 +138,13 @@
         <header class="hero-section">
             <div class="video-container">
                 <video autoplay muted loop playsinline class="hero-video" poster="img/intro-couple.png">
-                    <source src="img/hero-video.mp4" type="video/mp4">
+                    <source src="img/hero-video.webm" type="video/webm">
                 </video>
                 <div class="overlay"></div>
             </div>
             <div class="hero-content fade-in-up">
                 <p class="hero-subtitle">The Wedding of</p>
-                <h1 class="main-title">THEODORE <span class="ampersand-hero">&</span> ISABELLA</h1>
+                <h1 class="main-title">LEONARDO <span class="ampersand-hero">&</span> SOFIA</h1>
                 <div class="hero-divider"></div>
                 <p class="hero-date uppercase">September 12th, 2026</p>
             </div>
@@ -121,7 +156,7 @@
                 <div class="framed-layout">
                     <div class="framed-photo-wrapper fade-in-up">
                         <div class="double-border-box">
-                            <img src="https://images.pixieset.com/345237701/20842f8f32f996a7e3248597ce3ce983-large.jpeg" alt="Couple" class="framed-img">
+                            <img src="https://i.pinimg.com/736x/72/60/12/72601284cabe5683149a16070da708d2.jpg" alt="Couple" class="framed-img">
                         </div>
                     </div>
                     <div class="framed-text-content fade-in-up">
@@ -140,7 +175,7 @@
                 <div class="story-timeline">
                     <div class="story-row">
                         <div class="story-image-container fade-in-up">
-                            <img src="https://images.pixieset.com/345237701/c9d6f13a2dc5f802fbcea62acbd60ec9-large.jpeg" alt="The Beginning" class="story-img">
+                            <img src="https://i.pinimg.com/736x/f7/72/80/f77280d2206618894d8dfb37ddba0dea.jpg" alt="The Beginning" class="story-img">
                         </div>
                         <div class="story-text-container fade-in-up delay-1">
                             <h3 class="story-subtitle">New York, 2021</h3>
@@ -148,19 +183,19 @@
                                 We met at a gallery opening in SoHo on a rainy Tuesday. What started as a conversation about art quickly turned into dinner, and by dessert, we knew this was different.
                             </p>
                             <p class="story-paragraph">
-                                A few months later, Isabella moved to Los Angeles for work. For a year, we collected flight miles and late-night calls, proving that distance only made the heart grow fonder.
+                                A few months later, Sofia moved to Los Angeles for work. For a year, we collected flight miles and late-night calls, proving that distance only made the heart grow fonder.
                             </p>
                         </div>
                     </div>
 
                     <div class="story-row reverse-layout">
                         <div class="story-image-container fade-in-up delay-2">
-                             <img src="https://images.pixieset.com/345237701/353ae2a426258435f696f119de0e4dfe-large.jpeg" alt="The Proposal" class="story-img">
+                             <img src="https://i.pinimg.com/736x/7f/44/7d/7f447debb9953e21e0f7391e90347c71.jpg" alt="The Proposal" class="story-img">
                         </div>
                         <div class="story-text-container fade-in-up delay-3">
                             <h3 class="story-subtitle">The Proposal</h3>
                             <p class="story-paragraph">
-                                In 2024, Theodore moved to the West Coast so we could start our life together. On an autumn evening in Lake Como, under the wisteria at Villa d'Este, he asked the question.
+                                In 2024, Leonardo moved to the West Coast so we could start our life together. On an autumn evening in Lake Como, under the wisteria at Villa d'Este, he asked the question.
                             </p>
                             <p class="story-paragraph">
                                 We celebrated privately with wine and pasta, promising to spend the rest of our lives making memories just like that one.
@@ -171,7 +206,7 @@
 
                 <div class="story-footer text-center fade-in-up delay-4">
                     <p class="closing-line">And so the forever begins.</p>
-                    <p class="signature-dark">Theodore & Isabella</p>
+                    <p class="signature-dark">Leonardo & Sofia</p>
                 </div>
             </div>
         </section>
@@ -187,7 +222,7 @@
                     </div>
                     <div class="itinerary-item">
                         <img src="img/coctel-icon.png" alt="Cocktail" class="itinerary-icon">
-                        <h3 class="itinerary-name">Cocktail Hour</h3>
+                        <h3 class="itinerary-name">Cocktail</h3>
                         <p class="itinerary-time">4:30 PM</p>
                     </div>
                     <div class="itinerary-item">
@@ -197,7 +232,7 @@
                     </div>
                     <div class="itinerary-item">
                         <img src="img/pastel-icon.png" alt="Cake" class="itinerary-icon">
-                        <h3 class="itinerary-name">Cake Cutting</h3>
+                        <h3 class="itinerary-name">Cake</h3>
                         <p class="itinerary-time">8:00 PM</p>
                     </div>
                     <div class="itinerary-item">
@@ -206,9 +241,9 @@
                         <p class="itinerary-time">9:00 PM</p>
                     </div>
                     <div class="itinerary-item">
-                        <img src="img/despedida-icon.png" alt="After Party" class="itinerary-icon">
-                        <h3 class="itinerary-name">After Party</h3>
-                        <p class="itinerary-time">11:00 PM</p>
+                        <img src="img/despedida-icon.png" alt="Farewell" class="itinerary-icon">
+                        <h3 class="itinerary-name">Farewell</h3>
+                        <p class="itinerary-time">12:00 AM</p>
                     </div>
                 </div>
             </div>
@@ -316,7 +351,7 @@
                                 <p class="zelle-info">+1 (555) 012 3456</p>
 
                                 <div class="qr-display-box">
-                                    <img src="img/zelle-qr.png" alt="QR Zelle" class="qr-code-img">
+                                    <img src="img/zelleQR.webp" alt="QR Zelle" class="qr-code-img">
                                 </div>
                             </div>
                             
@@ -344,7 +379,7 @@
                             Please enter your personal code:
                         </p>
                         <div class="input-wrapper-centered">
-                            <input type="text" id="rsvp-code-input" placeholder="CODE" class="rsvp-code-style">
+                            <input type="text" id="rsvp-code-input" placeholder="CODE Ex: GUEST1" class="rsvp-code-style">
                         </div>
                         <button id="rsvp-check-btn" class="editorial-btn dark">ENTER</button>
                         <p id="rsvp-error-msg" style="display:none; color:#a85e5e; margin-top:15px; font-size: 0.8rem;">Invalid code, please try again.</p>
@@ -393,7 +428,7 @@
                     <div class="contact-wrapper">
                         <div class="contact-item">
                             <h3 class="contact-type">Email</h3>
-                            <a href="mailto:rsvp@theodoreandisabella.com" class="contact-link">rsvp@theodoreandisabella.com</a>
+                            <a href="mailto:rsvp@leonardoandSofia.com" class="contact-link">rsvp@leonardoandSofia.com</a>
                         </div>
                         <div class="contact-vertical-line"></div>
                         <div class="contact-item">
@@ -407,10 +442,10 @@
 
         <footer class="site-footer">
             <div class="footer-content">
-                <h2 class="footer-names">THEODORE <span class="footer-amp">&</span> ISABELLA</h2>
+                <h2 class="footer-names">LEONARDO <span class="footer-amp">&</span> SOFIA</h2>
                 <p class="footer-date">09 . 12 . 2026</p>
                 <div class="footer-divider"></div>
-                <a href="#" target="_blank" class="footer-credit">
+                <a href="https://www.instagram.com/madebysliver/" target="_blank" class="footer-credit">
                     MADE BY SLIVER
                 </a>
             </div>
